@@ -1,0 +1,5 @@
+# Creamy Sandalwood, Dry Papyrus
+
+[![make.fun](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2) [![rank](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/Oksidasi13/kitchen-perfumery-03/rank.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2) [![reward](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/Oksidasi13/kitchen-perfumery-03/reward.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2)
+
+Entry make.fun: `main.ts` menulis resep parfum DIY ringkas terinspirasi Santal 33 ke `entry.txt` di `MAKEFUN_OUTPUT_DIR` (default `/output`). Isinya catatan top, heart, dan base dalam gram, lalu pengenceran, cara mencampur, maserasi, dan catatan patch-test — semuanya dalam batas 1000 karakter. Resep ini orisinal dengan gaya inspired-by, bukan formula Le Labo. Tanpa dependensi di luar standard library Node; jalankan dengan `node main.ts`.
